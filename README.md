@@ -6,7 +6,6 @@
 
 *Help Desk Technician | Desktop Support Technician | IT Support Specialist*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8250df?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kayla-castle-027004291)
 [![GitHub](https://img.shields.io/badge/GitHub-@Code-NameKidsNextDoor-8250df?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Code-NameKidsNextDoor)
 [![Email](https://img.shields.io/badge/Email-Contact-8250df?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kayla.castle1028@gmail.com)
 ![🎖️ Veteran](https://img.shields.io/badge/%F0%9F%8E%96%EF%B8%8F%20Veteran-8250df?style=for-the-badge)

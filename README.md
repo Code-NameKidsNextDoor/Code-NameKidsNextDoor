@@ -1,4 +1,4 @@
-## Hi there 👋<div align="center">
+<div align="center">
 
 <img src="https://github.com/Code-NameKidsNextDoor.png" width="120" style="border-radius:50%;" alt="Kayla Castle"/>
 
@@ -6,6 +6,7 @@
 
 *Help Desk Technician | Desktop Support Technician | IT Support Specialist*
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8250df?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kayla-castle-027004291)
 [![GitHub](https://img.shields.io/badge/GitHub-@Code-NameKidsNextDoor-8250df?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Code-NameKidsNextDoor)
 [![Email](https://img.shields.io/badge/Email-Contact-8250df?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kayla.castle1028@gmail.com)
 ![🎖️ Veteran](https://img.shields.io/badge/%F0%9F%8E%96%EF%B8%8F%20Veteran-8250df?style=for-the-badge)
@@ -109,18 +110,3 @@ Motivated and detail-oriented Healthcare/IT professional with a background in he
 | Lab 5.5 | Incident Response Playbook Reviews, Splunk Alerting, & Forensic Imaging | ⏳ In Progress |
 
 </details>
-
-<!--
-**Code-NameKidsNextDoor/Code-NameKidsNextDoor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
